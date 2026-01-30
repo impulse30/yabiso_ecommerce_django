@@ -11,6 +11,7 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 
 from pathlib import Path
+import os
 import environ
 
 env = environ.Env(
@@ -43,9 +44,8 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "corsheaders",
-    "rest_framework_simplejwt",
     "rest_framework",
-    "rest_framework.permissions.IsAuthenticated",
+    "rest_framework_simplejwt",
     "api"
 ]
 
